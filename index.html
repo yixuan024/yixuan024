@@ -1,86 +1,67 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hans">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>作品集 | 个人主页</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cindy Low — Portfolio</title>
   <style>
-    :root {
-      --bg: #0f1115;
-      --card: #181b22;
-      --text: #eef1f6;
-      --muted: #9aa3b2;
-      --accent: #7c9cff;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px 80px; }
-    header { margin-bottom: 44px; }
-    h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 10px; }
-    .bio { color: var(--muted); max-width: 60ch; margin: 0 0 20px; }
-    .links a {
-      color: var(--accent);
-      text-decoration: none;
-      margin-right: 18px;
-      font-weight: 500;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: var(--card);
-      border-radius: 14px;
-      padding: 20px;
-      border: 1px solid rgba(255,255,255,0.06);
-    }
-    .card h2 { font-size: 1.15rem; margin: 0 0 8px; }
-    .card p { color: var(--muted); margin: 0 0 12px; font-size: 0.95rem; }
-    .tag {
-      display: inline-block;
-      font-size: 0.8rem;
-      color: var(--accent);
-      background: rgba(124,156,255,0.12);
-      padding: 2px 10px;
-      border-radius: 999px;
-    }
+    :root { --bg: #0f1115; --card: #181b22; --text: #f3f4f6; --muted: #9ca3af; --accent: #7c5cff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 56px 20px; }
+    header { margin-bottom: 48px; }
+    h1 { font-size: 2.2rem; margin-bottom: 8px; }
+    .sub { color: var(--muted); max-width: 60ch; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid #262b36; border-radius: 14px; overflow: hidden; }
+    .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #222631; }
+    .card-body { padding: 16px; }
+    .tag { display: inline-block; font-size: 12px; color: #c4b5fd; background: rgba(124,92,255,.16); padding: 2px 8px; border-radius: 999px; margin-bottom: 8px; }
+    .card h2 { font-size: 1.05rem; margin-bottom: 6px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    footer { margin-top: 56px; color: var(--muted); font-size: 0.9rem; }
+    a { color: #a78bfa; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <h1>你的名字</h1>
-      <p class="bio">数字媒体 / 3D 建模与交互设计学生。这里展示我的建模、动画、引擎场景与平面作品。</p>
-      <div class="links">
-        <a href="mailto:your@email.com">邮箱联系</a>
-        <a href="https://github.com/你的用户名" target="_blank" rel="noreferrer">GitHub</a>
-      </div>
+      <h1>Cindy Low</h1>
+      <p class="sub">Digital Media &amp; 3D Animation student — 专注于角色建模、产品动画、Unity 场景与平面视觉设计。</p>
     </header>
 
-    <main class="grid">
+    <section class="grid">
       <article class="card">
-        <h2>项目一：角色与配件建模</h2>
-        <p>说明制作流程、拓扑/UV 重点与渲染引擎。</p>
-        <span class="tag">Blender</span>
+        <img src="assets/project-1.jpg" alt="Blender 角色与道具建模" />
+        <div class="card-body">
+          <span class="tag">Blender · 3D</span>
+          <h2>Stylized Character &amp; Props</h2>
+          <p>UV 拆解、风格化材质与细节修模练习。</p>
+        </div>
       </article>
+
       <article class="card">
-        <h2>项目二：交互场景与灯光</h2>
-        <p>说明烘焙、后期效果与镜头叙事。</p>
-        <span class="tag">Unity</span>
+        <img src="assets/project-2.jpg" alt="Unity 交互场景与灯光烘焙" />
+        <div class="card-body">
+          <span class="tag">Unity · Interactive</span>
+          <h2>Baked Lighting Scene</h2>
+          <p>结合后期效果与烘焙光照的交互空间展示。</p>
+        </div>
       </article>
+
       <article class="card">
-        <h2>项目三：视觉与排版</h2>
-        <p>说明版式构思、字体层级与输出规格。</p>
-        <span class="tag">Photoshop</span>
+        <img src="assets/project-3.jpg" alt="平面排版与定格动画" />
+        <div class="card-body">
+          <span class="tag">Photoshop · Motion</span>
+          <h2>Editorial &amp; Stop Motion</h2>
+          <p>杂志封面版式设计以及逐帧剪辑作品。</p>
+        </div>
       </article>
-    </main>
+    </section>
+
+    <footer>
+      联系邮箱：<a href="mailto:your-email@example.com">your-email@example.com</a>
+    </footer>
   </div>
 </body>
 </html>
